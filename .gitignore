@@ -4,3 +4,9 @@ node_modules/
 .env
 .env.*
 .DS_Store
+
+.dev.vars*
+.env*
+.verification/
+node_modules/
+worker-configuration.d.ts

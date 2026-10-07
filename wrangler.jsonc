@@ -5,6 +5,40 @@
   "assets": {
     "directory": "./public",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "main": "src/worker.js",
+  "vars": {
+    "CONTACT_FROM": "website@forms.ddci-inc.co.jp",
+    "CONTACT_TO": "contact@ddci-inc.co.jp",
+    "TURNSTILE_SITE_KEY": "0x4AAAAAAFQXY6MGkyjfQe55",
+    "ALLOWED_ORIGINS": "https://ddci-inc.co.jp,https://ddci-website.kazuma-shiozawa0816.workers.dev,https://contact-ddci-website.kazuma-shiozawa0816.workers.dev"
+  },
+  "send_email": [
+    {
+      "name": "CONTACT_EMAIL",
+      "destination_address": "contact@ddci-inc.co.jp",
+      "allowed_sender_addresses": [
+        "website@forms.ddci-inc.co.jp"
+      ]
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "CONTACT_LIMITER",
+      "namespace_id": "2026100701",
+      "simple": {
+        "limit": 5,
+        "period": 60
+      }
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
   }
 }
