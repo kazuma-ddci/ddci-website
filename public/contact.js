@@ -45,9 +45,9 @@
       await loadWidget();
       if (widgetId !== null) window.turnstile.remove(widgetId);
       widgetId = window.turnstile.render('#contact-verification', {
-        sitekey: config.sitekey, action: 'contact', language: 'ja', theme: 'dark', size: 'flexible',
+        sitekey: config.sitekey, action: 'contact', language: 'ja',
         callback: value => { token = value; updateButton(); if (status.dataset.state !== 'success' && status.dataset.state !== 'error') show(''); },
-        'expired-callback': () => { token = ''; updateButton(); show('確認の有効期限が切れました。もう一度確認してください。'); window.turnstile.reset(widgetId); },
+        'expired-callback': () => { token = ''; updateButton(); show('送信前の確認を更新しています。少々お待ちください。'); window.turnstile.reset(widgetId); },
         'error-callback': () => { token = ''; updateButton(); show('送信前の確認を読み込めませんでした。「再読み込み」をお試しください。', 'error'); retry.hidden = false; }
       });
     } catch {

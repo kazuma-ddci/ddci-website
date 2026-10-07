@@ -22,7 +22,7 @@ Cloudflare Workers の静的アセット配信と、お問い合わせフォー�
 1. さくらのメールで受信箱 `contact@ddci-inc.co.jp` を作成し、ログインと受信を確認。
 2. Cloudflare Email Routing の宛先として同アドレスを登録し、確認メールから認証。
 3. 送信用の `forms.ddci-inc.co.jp` サブドメインに Email Routing を設定済み（ready）。同サブドメインの MX 3 件と SPF 1 件に加え、Cloudflare が `cf2024-1._domainkey.ddci-inc.co.jp` に専用の DKIM TXT を自動追加しました。既存レコードの変更・削除はありません。**`ddci-inc.co.jp` 本体の MX/SPF とさくらの DKIM は維持すること**。本体の受信は `ddci-mail.sakura.ne.jp` を使用。
-4. Turnstile の Managed ウィジェットを作成。許可ホストは `ddci-inc.co.jp`、`ddci-website.kazuma-shiozawa0816.workers.dev`、確認用の `contact-ddci-website.kazuma-shiozawa0816.workers.dev`。サイトキーを `wrangler.jsonc` の `TURNSTILE_SITE_KEY` に設定。
+4. Turnstile は Invisible（非表示）モードを使用。ロゴや確認枠を出さずに自動確認を行い、`privacy.html` で Turnstile Privacy Addendum を案内。許可ホストは `ddci-inc.co.jp`、`ddci-website.kazuma-shiozawa0816.workers.dev`、確認用の `contact-ddci-website.kazuma-shiozawa0816.workers.dev`。サイトキーを `wrangler.jsonc` の `TURNSTILE_SITE_KEY` に設定。
 5. 秘密キーを `npx wrangler secret put TURNSTILE_SECRET` で登録。秘密キーやパスワードをファイル・GitHub・チャットに記載しない。
 6. DNS/Cloudflare 変更内容とテスト送信先の承認を得た上で公開し、`contact@ddci-inc.co.jp` への実配達、相談者への返信先、PC/スマートフォンの画面を確認。
 

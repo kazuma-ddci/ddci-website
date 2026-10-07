@@ -2,7 +2,7 @@
 .contact form .consent input{width:18px;height:18px;flex:0 0 18px;margin:2px 0 0;padding:0;accent-color:#d01632}
 .contact form .consent span{font-size:inherit;color:inherit}
 .contact form .consent a,.contact .form-note a{text-decoration:underline;text-underline-offset:3px}
-#contact-verification{min-height:65px;margin:16px 0;max-width:100%}
+#contact-verification{margin:0;max-width:100%}
 #contact-form button:disabled{opacity:.5;cursor:not-allowed;transform:none}
 #contact-retry{margin:8px 0 16px;background:transparent;border:1px solid #7e5d66;color:#332027;padding:8px 16px;border-radius:20px}
 #contact-retry[hidden]{display:none}
