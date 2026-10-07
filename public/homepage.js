@@ -171,6 +171,7 @@ const tabs=[...root.querySelectorAll('[data-solution]')];function selectSolution
   root.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',event=>{
     const target=byId(link.getAttribute('href').slice(1));
     if(!target)return;event.preventDefault();nav.hidden=true;menu.setAttribute('aria-expanded','false');target.scrollIntoView({behavior:'auto',block:'start'});
+    if(link.classList.contains('skip-link'))target.focus({preventScroll:true});
   }));
   const motion=byId('process-motion');
   const phase=byId('process-phase');

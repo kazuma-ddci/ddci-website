@@ -299,3 +299,6 @@ html{scroll-behavior:smooth}body{margin:0;background:#f7f3ec}button,input,textar
 #ddci-site .site-content .service-capabilities{margin:18px 0 0;padding-left:1.25em;font-size:14px;line-height:1.9;color:#75675e}
 #ddci-site .site-content .service-capabilities li+li{margin-top:8px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#ddci-site>.skip-link{position:fixed;top:0;left:12px;transform:translateY(-120%);z-index:100;padding:12px 18px;background:#fffaf5;color:#302d2b;border:2px solid #bc1030;border-radius:0 0 8px 8px;font-family:'Zen Kaku Gothic New',sans-serif}
+#ddci-site>.skip-link:focus{transform:translateY(0)}
+#main-content:focus{outline:none}

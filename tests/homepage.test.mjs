@@ -25,6 +25,8 @@ for(const [reduced,width] of [[false,700],[false,280],[true,400]]){
     assert.deepEqual(errors,[]);
     const ids=[...d.querySelectorAll('[id]')].map(n=>n.id);assert.equal(ids.length,new Set(ids).size);
     assert.equal(d.querySelectorAll('h1').length,1);
+    assert.equal(d.querySelectorAll('main').length,1);
+    d.querySelector('.skip-link').click();assert.equal(d.activeElement,d.querySelector('main'));
     assert.equal(d.querySelector('h1').textContent,'日々の仕事を、もっとスムーズに。');
     assert.equal(d.querySelectorAll('.service-capabilities li').length,20);
     assert.equal(d.querySelectorAll('.service-visual').length,4);
