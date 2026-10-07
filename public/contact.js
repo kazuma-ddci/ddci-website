@@ -51,7 +51,7 @@
         'error-callback': () => { token = ''; updateButton(); show('送信前の確認を読み込めませんでした。「再読み込み」をお試しください。', 'error'); retry.hidden = false; }
       });
     } catch {
-      show('現在フォームを利用できません。「再読み込み」をお試しいただくか、info@ddci-inc.co.jp へご連絡ください。', 'error');
+      show('現在フォームを利用できません。「再読み込み」をお試しいただくか、contact@ddci-inc.co.jp へご連絡ください。', 'error');
       retry.hidden = false;
     } finally { setupRunning = false; }
   }
@@ -84,7 +84,7 @@
         status.focus();
       }
     } catch {
-      show('送信結果を確認できませんでした。入力内容は残っています。すぐに再送せず、時間をおいてご確認いただくか、info@ddci-inc.co.jp へご連絡ください。', 'error');
+      show('送信結果を確認できませんでした。入力内容は残っています。すぐに再送せず、時間をおいてご確認いただくか、contact@ddci-inc.co.jp へご連絡ください。', 'error');
     } finally {
       sending = false;
       inputs.forEach(input => { input.disabled = false; });

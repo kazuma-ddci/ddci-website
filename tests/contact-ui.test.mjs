@@ -5,10 +5,11 @@ import { JSDOM } from 'jsdom';
 
 const html = await readFile(new URL('../public/index.html', import.meta.url), 'utf8');
 const script = await readFile(new URL('../public/contact.js', import.meta.url), 'utf8');
+const homepageScript = await readFile(new URL('../public/homepage.js', import.meta.url), 'utf8');
 const settle = () => new Promise(resolve => setImmediate(resolve));
 
 async function page(t, submit) {
-  const dom = new JSDOM(html, { url: 'https://ddci-inc.co.jp/', runScripts: 'outside-only' });
+  const dom = new JSDOM(html, { url: 'https://ddci-inc.co.jp/', runScripts: 'outside-only', pretendToBeVisual: true });
   t.after(() => dom.window.close());
   const { window } = dom;
   const calls = [];
@@ -24,6 +25,7 @@ async function page(t, submit) {
     calls.push(JSON.parse(init.body));
     return submit();
   };
+  window.eval(homepageScript);
   window.eval(script);
   await settle();
   const form = window.document.getElementById('contact-form');

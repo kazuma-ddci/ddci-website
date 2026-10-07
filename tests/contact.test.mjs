@@ -19,7 +19,7 @@ function setup(t, options = {}) {
   });
   const env = {
     TURNSTILE_SITE_KEY: 'public-site-key', TURNSTILE_SECRET: 'private-test-value',
-    ALLOWED_ORIGINS: 'https://ddci-inc.co.jp', CONTACT_FROM: 'website@forms.ddci-inc.co.jp', CONTACT_TO: 'info@ddci-inc.co.jp',
+    ALLOWED_ORIGINS: 'https://ddci-inc.co.jp', CONTACT_FROM: 'website@forms.ddci-inc.co.jp', CONTACT_TO: 'contact@ddci-inc.co.jp',
     CONTACT_LIMITER: { limit: async () => ({ success: options.limited !== true }) },
     CONTACT_EMAIL: { send: async message => { if (options.sendError) throw new Error('sensitive provider failure'); sent.push(message); return { messageId: 'test-message' }; } },
     ASSETS: { fetch: async () => new Response('existing page') }
@@ -35,7 +35,7 @@ test('valid submission notifies only the configured inbox and replies to the vis
   assert.equal(result.ok, true);
   assert.ok(result.reference);
   assert.equal(sent.length, 1);
-  assert.equal(sent[0].to, 'info@ddci-inc.co.jp');
+  assert.equal(sent[0].to, 'contact@ddci-inc.co.jp');
   assert.equal(sent[0].from.email, 'website@forms.ddci-inc.co.jp');
   assert.equal(sent[0].replyTo, 'visitor@example.com');
   assert.ok(sent[0].text.includes('山田 太郎'));

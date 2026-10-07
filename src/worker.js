@@ -1,6 +1,6 @@
 const MAX_BODY_BYTES = 32768;
 const EMAIL = /^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9](?:[A-Za-z0-9.-]*[A-Za-z0-9])?\.[A-Za-z]{2,63}$/;
-const UNAVAILABLE = '現在フォームを利用できません。時間をおいて再度お試しいただくか、info@ddci-inc.co.jp へご連絡ください。';
+const UNAVAILABLE = '現在フォームを利用できません。時間をおいて再度お試しいただくか、contact@ddci-inc.co.jp へご連絡ください。';
 
 function json(body, status = 200, headers = {}) {
   return Response.json(body, { status, headers: { 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', ...headers } });
