@@ -31,3 +31,142 @@
 
 /* Founder origin: approved narrative, with a short entry point on the home page. */
 .origin-read-more{display:inline-block;font-size:12px;color:#a5122e;border-bottom:1px solid #d7a7b2;padding-bottom:5px;margin-top:22px}.brand-story h3{font-size:clamp(19px,1.65vw,24px);line-height:1.9}.origin-story{text-align:left;display:grid;grid-template-columns:1fr 1.15fr;gap:8%;align-items:start}.origin-heading h2{font-size:clamp(27px,2.8vw,40px);line-height:1.8}.origin-heading .name-order{justify-content:flex-start;margin-bottom:0}.origin-body>p{font-size:15px;line-height:2.2;margin:0 0 25px;color:#64575c}.origin-body>p:last-child{margin-bottom:0}.origin-body .origin-belief{font-family:'Shippori Mincho',serif;font-size:22px;line-height:1.9;color:#a5122e;border-top:1px solid #dfcdd3;padding-top:25px;margin-top:32px}@media(max-width:760px){.origin-story{grid-template-columns:1fr;gap:35px}.origin-heading h2{font-size:28px}.origin-body>p{font-size:15px}.origin-body .origin-belief{font-size:21px}.brand-story h3{font-size:20px}}
+
+/* Warm Ivory: approved palette A. Keep the original red/black logo assets. */
+:root {
+  --ivory: #f7f3ec;
+  --ivory-ink: #292724;
+  --ivory-muted: #625c57;
+  --ivory-line: #d9d1c9;
+  --ivory-card: #fffefc;
+  --brand-red: #c8102e;
+}
+
+/* The logo scrolls with the page; only the compact menu stays available. */
+header {
+  position: relative;
+  top: auto;
+  background: var(--ivory);
+  color: var(--ivory-ink);
+  border-bottom: 0;
+}
+header .menu {
+  display: block;
+  position: fixed;
+  top: max(23px, env(safe-area-inset-top));
+  right: 5%;
+  z-index: 52;
+  min-width: 80px;
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 1px solid #b8aea4;
+  border-radius: 30px;
+  background: var(--ivory);
+  color: var(--ivory-ink);
+  font: 11px Manrope, sans-serif;
+  letter-spacing: .08em;
+}
+header .menu:hover { background: #eee7de; }
+header .menu:focus-visible, header nav a:focus-visible {
+  outline: 2px solid var(--brand-red);
+  outline-offset: 4px;
+}
+header nav {
+  display: none;
+  position: fixed;
+  top: max(78px, calc(env(safe-area-inset-top) + 55px));
+  right: 5%;
+  left: auto;
+  z-index: 51;
+  width: min(360px, 90%);
+  max-height: calc(100vh - 96px);
+  max-height: calc(100dvh - 96px - env(safe-area-inset-top));
+  overflow-y: auto;
+  padding: 16px 24px 22px;
+  border: 1px solid var(--ivory-line);
+  border-radius: 8px;
+  background: var(--ivory-card);
+  color: var(--ivory-ink);
+  box-shadow: 0 12px 40px #29272412;
+  font-size: 14px;
+}
+header nav.open { display: grid; gap: 4px; }
+header nav > a { display: block; padding: 14px 0; }
+header nav .nav-contact {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 18px;
+  margin-top: 8px;
+  border-color: var(--ivory-line);
+}
+
+.hero {
+  background: var(--ivory);
+  color: var(--ivory-ink);
+}
+.hero .eyebrow, .hero-description,
+.hero-bottom, .hero-bottom p,
+.hero .motion-top, .hero .motion-bottom,
+.hero .live-label, .hero .speaker > span {
+  color: var(--ivory-muted);
+}
+.hero .accent-word { color: var(--brand-red); }
+.hero .primary { background: var(--brand-red); color: #fff; }
+.hero .primary:hover { background: #a90d27; }
+.hero-bottom { border-top-color: var(--ivory-line); }
+.hero .motion { --accent: var(--brand-red); }
+.hero .phase-track { background: var(--ivory-line); }
+.hero .phase-track i, .hero .voice-bars i { background: var(--brand-red); }
+.hero .motion-bottom button {
+  background: var(--ivory-card);
+  border-color: var(--ivory-line);
+  color: var(--ivory-ink);
+  width: 44px;
+  height: 44px;
+}
+.hero .core {
+  background: var(--ivory-card);
+  border-color: var(--ivory-line);
+  box-shadow: 0 12px 32px #66544712;
+  animation-name: ivoryCoreGlow;
+}
+.hero .thought {
+  background: var(--ivory-card);
+  border-color: var(--ivory-line);
+  color: var(--ivory-muted);
+}
+.hero .avatar { background: #e8dfd6; border-color: var(--ivory-line); }
+.hero .result {
+  background: var(--ivory-card);
+  border-color: #e7dfd7;
+  color: var(--ivory-ink);
+  box-shadow: 0 15px 35px #66544714;
+}
+.hero .result-head { color: var(--ivory-muted); }
+.hero .result-line { background: #e7dedb; }
+.hero .result-line.green { background: #c43850; }
+.hero .r2 { background: #fff9f5; }
+.hero .mini-step { color: var(--ivory-muted); }
+.hero .mini-step b { color: var(--brand-red); }
+@keyframes ivoryCoreGlow {
+  0%, 20%, 90%, 100% { box-shadow: 0 12px 32px #66544712; }
+  40%, 65% { box-shadow: 0 12px 36px #66544718, 0 0 32px #c8102e0d; }
+}
+
+/* Keep the same quiet opening surface on the linked philosophy page. */
+.philosophy-page .philosophy-hero { background: var(--ivory); }
+@media (min-width: 1600px) {
+  header .menu, header nav { right: max(5%, calc((100% - 1620px) / 2)); }
+}
+@media (max-width: 760px) {
+  header .menu { top: max(16px, env(safe-area-inset-top)); right: 6%; }
+  header nav {
+    top: max(70px, calc(env(safe-area-inset-top) + 54px));
+    right: 6%;
+    width: 88%;
+    max-height: calc(100vh - 88px);
+    max-height: calc(100dvh - 88px - env(safe-area-inset-top));
+    font-size: 13px;
+  }
+  .hero .motion-bottom { bottom: 0; }
+}
