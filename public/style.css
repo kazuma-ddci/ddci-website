@@ -170,3 +170,88 @@ header nav .nav-contact {
   }
   .hero .motion-bottom { bottom: 0; }
 }
+
+/* Subpage redesign: same paper, type, and header as the homepage. */
+body.is-redesign{background:#f4f1eb;color:#1c1917}
+body.is-redesign ::selection{background:#f0d5da;color:#1c1917}
+body.is-redesign header{position:sticky;top:0;z-index:50;height:calc(72px + env(safe-area-inset-top));padding:env(safe-area-inset-top) max(22px,4vw) 0;background:color-mix(in srgb,#f4f1eb 88%,transparent);backdrop-filter:blur(18px) saturate(1.2);border-bottom:1px solid rgba(28,25,23,.08);color:#1c1917}
+body.is-redesign header .menu{display:none}
+body.is-redesign header nav{display:flex;position:static;width:auto;max-height:none;overflow:visible;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;color:#3f3832;font-size:13.5px;gap:4px}
+body.is-redesign header nav>a{padding:8px 12px;border-radius:999px}
+body.is-redesign header nav>a:hover{background:rgba(28,25,23,.06)}
+body.is-redesign header nav a[aria-current=page]{color:#9f1830;background:rgba(159,24,48,.08)}
+body.is-redesign header nav .nav-contact{margin:0 0 0 8px;padding:0 16px;height:40px;border:0;border-radius:999px;background:#9f1830;color:#fffaf5;gap:0}
+body.is-redesign header nav .nav-contact:hover{background:#7d1226}
+body.is-redesign .logo{gap:12px}
+body.is-redesign .logo .brand-symbol{width:44px}
+body.is-redesign .logo .brand-wordmark{width:126px}
+body.is-redesign .skip,body.is-redesign .skip-link{position:fixed;top:0;left:12px;transform:translateY(-120%);z-index:80;background:#fffcf8;color:#1c1917;border:2px solid #9f1830;border-radius:0 0 8px 8px;padding:12px 18px}
+body.is-redesign .skip:focus,body.is-redesign .skip-link:focus{top:0;transform:translateY(0)}
+body.is-redesign .section{padding:96px max(22px,calc((100% - 1080px) / 2))}
+body.is-redesign .eyebrow{letter-spacing:.18em;color:#8d6848;font-weight:600}
+body.is-redesign h1,body.is-redesign h2,body.is-redesign h3{color:#1c1917;font-feature-settings:"palt"}
+body.is-redesign h2{line-height:1.45;letter-spacing:.03em}
+body.is-redesign p{color:#5c564e}
+body.is-redesign .philosophy-page .philosophy-hero{background:transparent;padding-top:72px;padding-bottom:48px}
+body.is-redesign .breadcrumb{margin-bottom:36px;letter-spacing:.16em;color:#8a7b70}
+body.is-redesign .philosophy-hero h1{font-size:clamp(46px,6vw,84px);line-height:1.25;letter-spacing:.02em}
+body.is-redesign .philosophy-hero h1 span{padding-left:.35em}
+body.is-redesign .philosophy-index{gap:12px;margin-top:40px}
+body.is-redesign .philosophy-index a{border:1px solid #e0d6ca;border-radius:999px;padding:10px 16px;color:#3f3832;background:#fffcf8;border-bottom:1px solid #e0d6ca}
+body.is-redesign .philosophy-index a:hover{border-color:#1c1917}
+body.is-redesign .mvv-block{gap:8%;padding-top:88px;padding-bottom:88px;align-items:center}
+body.is-redesign .mvv-label>span{letter-spacing:.16em;color:#8d6848}
+body.is-redesign .mvv-label img{background:#111;border-radius:12px;padding:22px 24px;max-width:280px}
+body.is-redesign .mvv-copy h2,body.is-redesign .value-list h2{line-height:1.45;letter-spacing:.03em}
+body.is-redesign .mvv-copy p,body.is-redesign .value-list p{color:#5c564e;font-size:16px;line-height:2.1}
+body.is-redesign .vision-block{background:#1c1917;color:#f6f1ea}
+body.is-redesign .vision-block h2{color:#f7f3ec}
+body.is-redesign .vision-block .mvv-copy p{color:#d2c6b8}
+body.is-redesign .vision-block .mvv-label>span{color:#e4b7ae}
+body.is-redesign .values-block{background:#fffcf8;align-items:start}
+body.is-redesign .value-list{display:grid;gap:0}
+body.is-redesign .value-list article{padding:8px 0 36px;margin-bottom:28px;border-bottom:1px solid #e6dfd6}
+body.is-redesign .value-list article>span{color:#9f1830;letter-spacing:.12em}
+body.is-redesign .origin-story{background:#f4f1eb}
+body.is-redesign .origin-heading h2{line-height:1.45}
+body.is-redesign .name-english{color:#9f1830;letter-spacing:.01em}
+body.is-redesign .name-order{color:#8a7b70}
+body.is-redesign .name-order strong{color:#9f1830}
+body.is-redesign .origin-body>p{color:#5c564e}
+body.is-redesign .origin-body .origin-belief{color:#9f1830;border-top-color:#e6dfd6}
+body.is-redesign .philosophy-next{background:#fffcf8;border-top:1px solid #e6dfd6}
+body.is-redesign .philosophy-next h2{margin-bottom:28px}
+body.is-redesign .button{border-radius:999px;padding:14px 22px;transition:background .2s ease,transform .2s ease,border-color .2s ease}
+body.is-redesign .button:hover{transform:translateY(-2px)}
+body.is-redesign .philosophy-link{background:#9f1830;color:#fffaf5}
+body.is-redesign .philosophy-link:hover{background:#7d1226}
+body.is-redesign .secondary-link{background:transparent;border:1px solid #d9cfc3;color:#1c1917;margin-left:12px}
+body.is-redesign .secondary-link:hover{border-color:#1c1917;background:#f4f1eb}
+body.is-redesign .legal{max-width:760px}
+body.is-redesign .legal h1{font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(36px,5vw,56px);line-height:1.35;letter-spacing:.03em;margin:8px 0 28px}
+body.is-redesign .legal h3{font-family:'Shippori Mincho',serif;font-size:22px;font-weight:500;margin:40px 0 12px;color:#1c1917}
+body.is-redesign .legal p{font-size:15px;line-height:2;margin:0 0 8px}
+body.is-redesign .legal a{color:#9f1830;text-decoration:underline;text-underline-offset:3px}
+body.is-redesign footer{background:#fffcf8;border-top:1px solid #e6dfd6;color:#5f584f;padding:36px max(22px,4vw);gap:24px}
+body.is-redesign footer .logo{color:#1c1917}
+body.is-redesign a:focus-visible,body.is-redesign button:focus-visible{outline:2px solid #9f1830;outline-offset:3px}
+@media(max-width:860px){
+  body.is-redesign header{height:calc(68px + env(safe-area-inset-top))}
+  body.is-redesign header .menu{display:inline-flex;align-items:center;justify-content:center;position:static;min-width:72px;min-height:40px;margin-left:auto;padding:0 14px;border:1px solid #d9cfc3;border-radius:999px;background:#fffcf8;color:#1c1917;font:500 11px/1 'Zen Kaku Gothic New',sans-serif;letter-spacing:.08em}
+  body.is-redesign header nav{display:none;position:absolute;top:calc(100% + 8px);right:16px;left:auto;width:min(300px,calc(100% - 32px));padding:8px;border:1px solid #e6dfd6;border-radius:16px;background:#fffcf8;box-shadow:0 18px 50px rgba(28,25,23,.12);font-size:15px}
+  body.is-redesign header nav.open{display:grid;gap:2px}
+  body.is-redesign header nav>a{padding:12px 14px;border-radius:10px}
+  body.is-redesign header nav .nav-contact{margin:6px 8px 8px;height:44px;justify-content:center}
+  body.is-redesign .logo .brand-symbol{width:36px}
+  body.is-redesign .logo .brand-wordmark{width:108px}
+  body.is-redesign .philosophy-hero h1{font-size:42px}
+  body.is-redesign .philosophy-hero h1 span{padding-left:0}
+  body.is-redesign .mvv-block{grid-template-columns:1fr;gap:28px;padding-top:64px;padding-bottom:64px}
+  body.is-redesign .origin-story{grid-template-columns:1fr;gap:28px}
+  body.is-redesign .philosophy-next .button{display:flex;margin:10px auto;max-width:280px}
+  body.is-redesign .secondary-link{margin-left:auto}
+  body.is-redesign footer{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){
+  body.is-redesign .button:hover{transform:none}
+}
